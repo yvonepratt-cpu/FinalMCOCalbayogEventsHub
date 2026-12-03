@@ -76,29 +76,29 @@ export default function BuyTicketScreen({ route, navigation }) {
       // Generate an ID using the current timestamp
       id: Date.now().toString(),
 
-      // Save the selected event name
+     //Stores the name of the selected event.
       eventName: event.name,
 
-      // Save the event date and location
+      // Stores the scheduled date of the event and location
       date: event.date,
       venue: event.venue,
 
-      // Save the number of tickets
+      // Stores the number of tickets selected
       quantity: quantity,
 
-      // Save the price of one ticket
+      // Stores the price of one ticket as a numerical value
       unitPrice: event.numericPrice,
 
-      // Save the total ticket price
+      // Stores the calculated total amount with the PHP currency label
       totalPrice: `PHP ${totalPrice}`,
 
-      // Save the date and time of booking
+      // Stores the date and time when the booking was created
       bookingDate: formattedDateTime,
 
-      // Set the initial booking status
+      // Sets the initial booking status to Confirmed
       status: 'Confirmed',
 
-      // Save the event's theme color
+      // Stores the theme color associated with the event
       accentColor: activeColor
     };
 
